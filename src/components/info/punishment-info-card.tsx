@@ -22,7 +22,7 @@ export const PunishmentInfoCard = async ({ type, punishment }: PunishmentInfoCar
   return (
     <div className="rounded-2xl border bg-card p-6 text-center shadow-xs md:p-8">
       <div className="flex flex-col items-center gap-8 md:flex-row md:items-start md:justify-center">
-        {/* Punished player */}
+        {}
         <div className="flex flex-1 flex-col items-center gap-4">
           <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
             {dictionary.words.player}
@@ -52,12 +52,12 @@ export const PunishmentInfoCard = async ({ type, punishment }: PunishmentInfoCar
           </div>
         </div>
 
-        {/* Punishment details (desktop) */}
+        {}
         <div className="hidden w-[350px] shrink-0 md:block">
           <PunishmentDetails type={type} dictionary={dictionary} lang={lang} punishment={punishment} />
         </div>
 
-        {/* Staff */}
+        {}
         <div className="flex flex-1 flex-col items-center gap-4">
           <h2 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
             {dictionary.words.staff}
@@ -96,7 +96,7 @@ export const PunishmentInfoCard = async ({ type, punishment }: PunishmentInfoCar
         </div>
       </div>
 
-      {/* Punishment details (mobile) */}
+      {}
       <div className="mx-auto mt-6 w-full max-w-[350px] md:hidden">
         <PunishmentDetails type={type} dictionary={dictionary} lang={lang} punishment={punishment} />
       </div>

@@ -30,7 +30,6 @@ const Lang = (props: LanguageProviderProps) => {
     try {
       localStorage.setItem("lang", newLang)
     } catch (e) {
-      // Unsupported
     }
   }, [])
 
@@ -46,7 +45,6 @@ const Lang = (props: LanguageProviderProps) => {
         setLocalLang(props.lang)
       }
     } catch (e) {
-      // Unsupported
     }
   }, [])
 
@@ -60,7 +58,6 @@ const Lang = (props: LanguageProviderProps) => {
     })
   }, [lang]);
 
-  // localStorage event handling
   React.useEffect(() => {
     const handleStorage = (e: StorageEvent) => {
       if (e.key !== "lang") {

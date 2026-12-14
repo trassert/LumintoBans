@@ -12,21 +12,18 @@ export const siteConfig = {
     default: "ru",
   },
   console: {
-    name: "Консоль", // Just for filter badge
-    uuid: "CONSOLE", // Used for filter url and to check if a punishment was made from the Console.
+    name: "Консоль",
+    uuid: "CONSOLE",
     icon: "/bans/console.webp",
     body: "/bans/console-body.webp",
     bust: "/bans/console-bust.webp",
   },
   defaultPlayerLookup: "Trassert",
-  // Default skin shown when the skin service can't resolve a player.
-  // Paths include the basePath, same as logo/favicon above.
   defaultSkin: {
     head: "/bans/steve-head.png",
     body: "/bans/steve-body.png",
     bust: "/bans/steve-bust.png",
   },
-  // When enabled, body and bust images will show a steve skin
   bedrock: {
     enabled: false,
     prefix: "",
@@ -35,7 +32,6 @@ export const siteConfig = {
     dateFormat: "yyyy-MM-dd hh:mm:ss",
     pages: {
       main: {
-        // Placeholders: {total}, {bans}, {mutes}, {kicks}, {warns}
         description: `
         Веб-интерфейс наказаний.
 
@@ -48,7 +44,6 @@ export const siteConfig = {
         `
       },
       history: {
-        // Placeholders: {total}, {bans}, {mutes}, {kicks}, {warns}
         description: `
         Всего наказаний: {total}
 
@@ -59,7 +54,6 @@ export const siteConfig = {
         `
       },
       player: {
-        // Placeholders: {name}, {total}, {bans}, {mutes}, {kicks}, {warns}
         description: `
         Наказания игрока {name}.
 
@@ -100,25 +94,20 @@ export const siteConfig = {
         },
       },
       bans: {
-        // Placeholders: {total}
         description: "Всего банов: {total}"
       },
       mutes: {
-        // Placeholders: {total}
         description: "Всего мутов: {total}"
       },
       warns: {
-        // Placeholders: {total}
         description: "Всего варнов: {total}"
       },
       kicks: {
-        // Placeholders: {total}
         description: "Всего киков: {total}"
       },
     },
     punishments: {
       ban: {
-        // Placeholders: {name}, {staff}, {reason}, {time}, {duration}, {server}
         description: `
         👤 Игрок: {name}
         👮 Персонал: {staff}
@@ -129,7 +118,6 @@ export const siteConfig = {
         `
       },
       mute: {
-        // Placeholders: {name}, {staff}, {reason}, {time}, {duration}, {server}
         description: `
         👤 Игрок: {name}
         👮 Персонал: {staff}
@@ -140,7 +128,6 @@ export const siteConfig = {
         `
       },
       warn: {
-        // Placeholders: {name}, {staff}, {reason}, {time}, {server}
         description: `
         👤 Игрок: {name}
         👮 Персонал: {staff}
@@ -150,7 +137,6 @@ export const siteConfig = {
         `
       },
       kick: {
-        // Placeholders: {name}, {staff}, {reason}, {time}, {server}
         description: `
         👤 Игрок: {name}
         👮 Персонал: {staff}

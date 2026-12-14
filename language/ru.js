@@ -36,12 +36,10 @@ const language = {
   pages: {
     home: {
       title: "Главная",
-      // Placeholders: {total}, {bans}, {mutes}, {kicks}, {warns}
       subtitle: "Список наказаний на сервере Люминт"
     },
     history: {
       title: "История",
-      // Placeholders: {total}
       subtitle: "Всего наказаний: {total}",
       table: {
         heads: {
@@ -63,7 +61,6 @@ const language = {
     },
     bans: {
       title: "Баны",
-      // Placeholders: {total}
       subtitle: "Всего банов: {total}",
       table: {
         heads: {
@@ -92,7 +89,6 @@ const language = {
     },
     mutes: {
       title: "Муты",
-      // Placeholders: {total}
       subtitle: "Всего мутов: {total}",
       table: {
         heads: {
@@ -121,7 +117,6 @@ const language = {
     },
     warns: {
       title: "Варны",
-      // Placeholders: {total}
       subtitle: "Всего варнов: {total}",
       table: {
         heads: {
@@ -138,7 +133,6 @@ const language = {
     },
     kicks: {
       title: "Кики",
-      // Placeholders: {total}
       subtitle: "Всего киков: {total}",
       table: {
         heads: {
@@ -153,7 +147,6 @@ const language = {
       }
     },
     playerHistory: {
-      // Placeholders: {player}
       title: "{player}"
     },
     errors: {

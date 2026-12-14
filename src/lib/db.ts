@@ -14,9 +14,6 @@ function createClient(): PrismaClient {
   return new PrismaClient({ adapter });
 }
 
-// Lazily create the client so module import (e.g. during next build page-data
-// collection) does not fail when DATABASE_URL is unavailable. The client is
-// only instantiated on first property access, i.e. when a query actually runs.
 function getClient(): PrismaClient {
   if (!globalThis.prisma) {
     globalThis.prisma = createClient();

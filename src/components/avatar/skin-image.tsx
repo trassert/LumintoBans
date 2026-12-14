@@ -8,11 +8,6 @@ interface SkinImageProps extends Omit<React.ImgHTMLAttributes<HTMLImageElement>,
   alt?: string;
 }
 
-// Renders a skin and walks through the fallbacks (e.g. the renderer's default
-// 3D skin, then a bundled placeholder) whenever a source fails to load, so a
-// preview never degrades to a broken image or a mismatched flat placeholder.
-// Keying on the requested source remounts the image whenever the skin changes,
-// which resets the fallback step without needing to sync state in an effect.
 export const SkinImage = (props: SkinImageProps) => (
   <SkinImageSources key={props.src} {...props} />
 );
