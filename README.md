@@ -1,3 +1,5 @@
+### Репозиторий архивирован. Теперь используется [этот](https://github.com/trassert/Luminto/tree/bans) (написан на 🐍 Python)
+
 <div align="center">
   <img style="width:100px;" src="https://cdn.yosoyvillaa.dev/uploads/next-litebans.png" alt="MelodyMine Logo">
 
